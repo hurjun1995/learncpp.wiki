@@ -11,3 +11,16 @@
 - In C++, variable type must be known at compile-time and types cannot be changed without recompiling.
 Best practice: better to define multiple variables in multiple lines rather than in a single statement for better readability!
 - Best practice: better to define multiple variables in multiple lines rather than in a single statement for better readability!
+## 1.4 Variable Assignment and Initialization
+- Int width; // define an integer variable named width
+- Width = 5; // copy assignment of value 5 into variable width
+- Copy assignment copies the value on the right-hand side to the variable on the left-hand side.
+- Initialization = definition + assignment
+ - Int width = 5; //copy initialization of value 5 into variable width
+ - Int width( 5 ); // direct initialization of value 5 into variable width
+ - Int width{ 5 }; // direct brace initialization (preffered)
+ - Int width{}; // zero initialization to value 0
+ - Int width{4.5}; // error: not all double values fit into an int. Copy and direct initialization would drop fractional 
+ part and result in initialization of value 4 into variable width. Only brace initialization is safe from this!
+- For advanced types, direct initialization may perform better.
+- Best practice: initialize variables upon creation!
