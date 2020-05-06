@@ -16,11 +16,19 @@ Best practice: better to define multiple variables in multiple lines rather than
 - Width = 5; // copy assignment of value 5 into variable width
 - Copy assignment copies the value on the right-hand side to the variable on the left-hand side.
 - Initialization = definition + assignment
- - Int width = 5; //copy initialization of value 5 into variable width
- - Int width( 5 ); // direct initialization of value 5 into variable width
- - Int width{ 5 }; // direct brace initialization (preffered)
- - Int width{}; // zero initialization to value 0
- - Int width{4.5}; // error: not all double values fit into an int. Copy and direct initialization would drop fractional 
+  - Int width = 5; //copy initialization of value 5 into variable width
+  - Int width( 5 ); // direct initialization of value 5 into variable width
+  - Int width{ 5 }; // direct brace initialization (preffered)
+  - Int width{}; // zero initialization to value 0
+  - Int width{4.5}; // error: not all double values fit into an int. Copy and direct initialization would drop fractional 
  part and result in initialization of value 4 into variable width. Only brace initialization is safe from this!
 - For advanced types, direct initialization may perform better.
 - Best practice: initialize variables upon creation!
+
+## 1.5 Intro to iostream: cout, cin, and endl
+- Since std::endl moves cursor to the next line AND flush the output stream, \n usually performs better.
+- << is insertion operator; >> is extraction operator
+
+## 1.6 Uninitialized variables and undefined behaviour
+- Uninitialized variable: unlike other languages, C/C++ doesn’t initialize most variabeles to a given value (such as zero) automatically. Thus, when a variable is assigned a memory location by the compiler but not initialized, the default value of that variable may be whatever garbage value happens to already be in that memory location!
+- Always initialize your variables upon creation!
