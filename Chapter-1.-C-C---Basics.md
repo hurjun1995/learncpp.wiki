@@ -32,3 +32,15 @@ Best practice: better to define multiple variables in multiple lines rather than
 ## 1.6 Uninitialized variables and undefined behaviour
 - Uninitialized variable: unlike other languages, C/C++ doesn’t initialize most variabeles to a given value (such as zero) automatically. Thus, when a variable is assigned a memory location by the compiler but not initialized, the default value of that variable may be whatever garbage value happens to already be in that memory location!
 - Always initialize your variables upon creation!
+
+## 1.7 Keywords and Naming Identifiers
+- both styles: my_function_name and myFunctionName are common! Former (intercapped) is easier to read.
+- Avoid naming the identifiers starting with an underscore, as these names are typically reserved for OS, library, and/or compiler use.
+- Avoid abbreviations when naming identifiers.
+
+## 1.8 Intro to literals and operators
+- literal (= literal constant): fixed value that has been inserted directly into the source code.
+- operators examples: operator+, operator>>, new, delete, throw
+- The number of operands that an operator takes as input is called operator's *arity*.
+  - **Unary** operators act on one operand. ex) -5: operator- takes literal operand 5 and flip its sign
+  - **Binary** operators act on 2 operands. ex) 2 + 3, std::cout << "hi"
