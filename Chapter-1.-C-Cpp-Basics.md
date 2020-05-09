@@ -44,3 +44,17 @@ Best practice: better to define multiple variables in multiple lines rather than
 - The number of operands that an operator takes as input is called operator's *arity*.
   - **Unary** operators act on one operand. ex) -5: operator- takes literal operand 5 and flip its sign
   - **Binary** operators act on 2 operands. ex) 2 + 3, std::cout << "hi"
+
+## 1.9 Intro to expressions
+- expression: a combination of literals, variables, operators, and explicit function calls that produce a *single* output value. This output value is **result** of the expression as a result of **evaluation** of **expression**.
+- ex) statement: `int x{ 2 + 3 }`
+  - in the form of: `type identifier { expression }`
+- expressions do not end in a semicolon, and cannot be compiled by themselves. It's part of a statement.
+- **expression statement** is a statement that consists of an expression followed by a semicolon. ex) `x = 5;`
+- Values calculated in an expression are discarded at the end of the expression.
+- Statements are used when we want the program to *perform an action*, and expressions are used when we want the program to *calculate a value*.
+- a statement may or may not contain an expression (ex. `int x;` is just a variable definition!)
+- ex) `std::cout << x` is **expression statement** because it evaluates to a value (of type ostream&). This allows us to chain multiple outputs (`std::cout << x << y`). This ostream& object is discarded if not used.
+
+## 1.10 Developing your first program
+- Best practice: New programmers often try to write an entire program all at once, and then get overwhelmed when it produces a lot of errors. A better strategy is to add one piece at a time, make sure it compiles, an test it. Then when you're sure it's working, move on to the next piece.
