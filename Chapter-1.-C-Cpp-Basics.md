@@ -23,6 +23,7 @@ Best practice: better to define multiple variables in multiple lines rather than
   - Int width{4.5}; // error: not all double values fit into an int. Copy and direct initialization would drop fractional 
  part and result in initialization of value 4 into variable width. Only brace initialization is safe from this!
 - For advanced types, direct initialization may perform better.
+- Prefer uniform initialization over other initialization forms, and prefer initialization over assignment!
 - Best practice: initialize variables upon creation!
 
 ## 1.5 Intro to iostream: cout, cin, and endl
