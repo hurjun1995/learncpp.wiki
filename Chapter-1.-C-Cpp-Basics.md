@@ -52,7 +52,7 @@ Best practice: better to define multiple variables in multiple lines rather than
   - in the form of: `type identifier { expression }`
 - expressions do not end in a semicolon, and cannot be compiled by themselves. It's part of a statement.
 - **expression statement** is a statement that consists of an expression followed by a semicolon. ex) `x = 5;`
-- Values calculated in an expression are discarded at the end of the expression.
+- Values calculated in an expression are **discarded** at the end of the expression.
 - Statements are used when we want the program to *perform an action*, and expressions are used when we want the program to *calculate a value*.
 - a statement may or may not contain an expression (ex. `int x;` is just a variable definition!)
 - ex) `std::cout << x` is **expression statement** because it evaluates to a value (of type ostream&). This allows us to chain multiple outputs (`std::cout << x << y`). This ostream& object is discarded if not used.
