@@ -22,3 +22,8 @@
 ## 2.5 Why functions are useful, and how to use them effectively
 - if a code snippet has a well-defined set of inputs and outputs, define a function for it even if the code is only done once!
 - calculating a value and printing the calculated value should be in separate functions ("one task" rule!)
+
+## 2.6 Whitespace and basic formatting
+- Quoted text separated by nothing but whitespace (spaces, tabs, or newlines) will be concantenated:
+  - `std::cout << "Hello "
+     "world!"; // prints "Hello world!"`
